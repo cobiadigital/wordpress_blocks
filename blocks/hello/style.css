@@ -1,0 +1,10 @@
+.wp-block-wpb-hello {
+	padding: 0.75rem 1rem;
+	background: #f6f7f7;
+	border-radius: 4px;
+}
+
+.wp-block-wpb-hello .wpb-hello__message {
+	margin: 0;
+	font-size: 1.125rem;
+}
